@@ -1,0 +1,182 @@
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiohttp-retry==2.9.1
+aiosignal==1.4.0
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+asttokens @ file:///C:/Users/task_179302521481068/croot/asttokens_1793025362285/work
+attrs==26.1.0
+bcrypt==5.1.0
+bokeh==3.9.2
+build==1.6.1
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+chromadb==1.5.9
+click==8.5.1
+cloudpickle==3.1.3
+colorama @ file:///C:/ci_311/colorama_1676422310965/work
+comm @ file:///C:/miniconda3/conda-bld/comm_1763119240032/work
+contourpy==1.3.3
+cryptography==51.0.1
+cycler==0.12.1
+debugpy @ file:///C:/Users/task_Zjf71EwsRq-QX_0/croot/debugpy_1783354555614/work
+distro==1.9.0
+durationpy==0.12
+executing @ file:///C:/Users/task_179319726763902/croot/executing_1793197421380/work
+filelock==4.6.1
+filetype==1.2.0
+flatbuffers==26.12.11
+fonttools==4.69.1
+frozenlist==1.8.0
+fsspec==2026.9.0
+google-auth==2.63.6
+google-genai==3.9.0
+googleapis-common-protos==1.76.0
+grpcio==1.86.1
+h11==0.16.0
+hf-xet==1.8.2
+httpcore==1.0.9
+httpcore2==2.18.1
+httptools==0.9.0
+httpx==0.29.0
+httpx-sse==0.4.3
+httpx2==2.18.1
+huggingface_hub==2.8.0
+idna==3.22
+importlib_resources==7.1.0
+ipykernel @ file:///C:/Users/task_TobpNfcFS32P6_0/croot/ipykernel_1785763795400/work
+ipython @ file:///C:/Users/task_179371397239749/croot/ipython_1793714297193/work
+ipython_pygments_lexers @ file:///C:/b/abs_b66hj1lo19/croot/ipython_pygments_lexers_1744753262043/work
+jedi @ file:///C:/Users/task_179318677781850/croot/jedi_1793186985509/work
+Jinja2==3.1.6
+jiter==0.20.1
+joblib==1.6.0
+jsonpatch==1.49
+jsonpointer==3.12
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+jupyter_client @ file:///C:/Users/task_178885721278320/croot/jupyter_client_1788857926151/work
+jupyter_core @ file:///C:/miniconda3/conda-bld/jupyter_core_1764588344213/work
+kernels==0.19.3
+kiwisolver==1.5.1
+kubernetes==37.0.3
+langchain==1.7.0
+langchain-chroma==1.2.0
+langchain-classic==1.1.0
+langchain-community==0.4.2
+langchain-core==1.9.5
+langchain-google-genai==4.6.0
+langchain-huggingface==1.3.0
+langchain-protocol==0.0.22
+langchain-text-splitters==1.2.0
+langgraph==1.3.4
+langgraph-checkpoint==4.4.1
+langgraph-prebuilt==1.1.3
+langgraph-sdk==0.4.17
+langsmith==0.16.12
+lark==1.3.1
+linkify-it-py==2.2.3
+Markdown==3.11.4
+markdown-it-py==4.4.0
+MarkupSafe==3.0.4
+matplotlib==3.11.2
+matplotlib-inline @ file:///C:/Users/task_179337692028854/croot/matplotlib-inline_1793377003587/work
+mdit-py-plugins==0.8.0
+mdurl==0.1.2
+meteorjson==3.13.0
+mmh3==5.3.2
+mpmath==1.3.0
+multidict==7.3.0
+narwhals==2.31.0
+nest-asyncio2 @ file:///C:/Users/task_UBrlwv-RS_eH1_0/croot/nest-asyncio2_1785322590172/work
+networkx==3.6.1
+nh3==0.3.8
+numpy==2.4.6
+oauthlib==4.0.1
+onnxruntime==1.32.0
+openai==3.72.0
+opentelemetry-api==1.46.2
+opentelemetry-exporter-otlp-common==0.67b2
+opentelemetry-exporter-otlp-proto-common==1.46.2
+opentelemetry-exporter-otlp-proto-grpc==1.46.2
+opentelemetry-proto==1.46.2
+opentelemetry-sdk==1.46.2
+opentelemetry-semantic-conventions==0.67b2
+orjson==3.13.0
+ormsgpack==1.13.1
+overrides==7.7.0
+packaging==26.3
+pandas==3.1.2
+panel==1.9.6
+panel-material-ui==0.16.7
+param==2.5.0
+parso @ file:///C:/Users/task_177867409573477/croot/parso_1778674220283/work
+pillow==13.0.0
+platformdirs @ file:///C:/Users/task_179387900978189/croot/platformdirs_1793879107260/work
+prompt_toolkit @ file:///C:/Users/task_Q0zvGw-wQDmXu_0/croot/prompt-toolkit-split_1785325203392/work
+propcache==0.5.4
+protobuf==7.37.0
+psutil @ file:///C:/Users/task_179337963684611/croot/psutil_1793379924838/work
+pure_eval @ file:///C:/Users/task_179120829069035/croot/pure_eval_1791208372096/work
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
+pybase64==1.5.3
+pycparser==3.12
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pydantic_core==2.50.5
+Pygments @ file:///C:/Users/task_179034415994651/croot/pygments_1790344301557/work
+pyparsing==3.3.3
+pypdf==7.4.1
+PyPika==0.51.1
+pyproject_hooks==1.3.3
+python-dateutil @ file:///C:/Users/task_179423937962569/croot/python-dateutil_1794240182660/work
+python-dotenv==1.2.4
+pyviz_comms==3.0.6
+pywin32 @ file:///C:/Users/task_179433472938691/croot/pywin32_1794334815665/work
+PyYAML==6.0.5
+pyzmq @ file:///C:/Users/task_178939049214303/croot/pyzmq_1789390581505/work
+referencing==0.37.0
+regex==2026.12.10
+requests==2.34.2
+requests-oauthlib==2.0.0
+requests-toolbelt==1.0.0
+rich==15.0.0
+rpds-py==2026.9.1
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.17.1
+sentence-transformers==6.3.0
+shellingham==1.5.4
+sniffio==1.3.1
+SQLAlchemy==2.1.10
+stack_data @ file:///C:/Users/task_179336613423371/croot/stack_data_1793366293683/work
+sympy==1.14.0
+tenacity==9.1.4
+threadpoolctl==3.8.0
+tiktoken==0.14.0
+tokenizers==0.23.3
+tomlkit==0.15.3
+torch==2.16.0
+tornado @ file:///C:/Users/task_179490188582976/croot/tornado_1794901984014/work
+tqdm==4.70.2
+traitlets @ file:///C:/Users/task_179301274736605/croot/traitlets_1793012904537/work
+transformers==5.27.1
+truststore==0.10.5
+typer==0.29.4
+typing-inspection==0.4.5
+typing_extensions @ file:///C:/Users/task_XGSspINPRKGcP_0/croot/typing_extensions_1784101076376/work
+tzdata @ file:///home/task_179371895666212/croot/python-tzdata_1793719013140/work
+urllib3==2.8.1
+uuid_utils==0.20.0
+uvicorn==0.58.0
+watchfiles==1.3.0
+wcwidth @ file:///C:/Users/task_179422923357542/croot/wcwidth_1794229324431/work
+websocket-client==1.9.2
+websockets==17.4
+xxhash==4.1.0
+xyzservices==2026.9.1
+yarl==1.25.1
+zstandard==0.26.0

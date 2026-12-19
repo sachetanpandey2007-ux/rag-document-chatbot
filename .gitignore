@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Local Vector DB & Temp Files
+chroma_hf_db/
+temp.pdf
+
+# Python Cache & Environments
+__pycache__/
+*.pyc
+.venv/
+venv/
